@@ -2,7 +2,7 @@
 // liveUrl / repoUrl are "" until provided; the UI hides unconfigured links.
 //
 // `kind` drives the personal-vs-professional distinction in the UI:
-//   'personal'     → self-owned products (Brain Dump, ReplyZen)
+//   'personal'     → self-owned products (Brain Dump)
 //   'professional' → client / employer work at Wiseboxs (CPaaS, EdTech, Krafon)
 // NDA-protected professional work is described through publicly safe technical
 // contribution only — no confidential product, backend, client or asset detail.
@@ -74,49 +74,6 @@ export const PROJECTS: Project[] = [
     featured: true,
     kind: 'personal',
     accentPreview: 'braindump',
-  },
-  {
-    slug: 'replyzen',
-    index: '02',
-    title: 'ReplyZen',
-    subtitle: 'Instagram DM automation platform',
-    summary:
-      'A full-stack Instagram automation platform that turns public comments into direct-message workflows for creators and businesses.',
-    description:
-      'ReplyZen connects Instagram accounts through the Meta Graph API and listens for engagement via webhooks. Keyword triggers fire automated public replies and DMs — text, image or link — with dynamic variables, Follow Gates and Email Gates for lead capture. Captured leads are managed and exportable, with background processing handled through Redis queues.',
-    role: 'Full-stack ownership — frontend, APIs, integrations & queues',
-    context: 'Personal product',
-    year: '2025',
-    status: 'In development',
-    features: [
-      'Instagram account integration via Meta Graph API',
-      'Webhook-driven engagement handling',
-      'Keyword triggers & public comment replies',
-      'DM automation — text, image & link messages',
-      'Dynamic variables in responses',
-      'Follow Gate & Email Gate lead capture',
-      'Lead management with CSV export',
-      'Authentication (JWT) & background processing',
-      'Redis queues & PostgreSQL persistence',
-      'REST APIs',
-    ],
-    stack: [
-      'Vue.js',
-      'Node.js',
-      'Express.js',
-      'PostgreSQL',
-      'Redis',
-      'Tailwind CSS',
-      'JWT',
-      'Meta Graph API',
-      'Webhooks',
-      'Cloudflare',
-    ],
-    liveUrl: '',
-    repoUrl: 'https://github.com/Md-Kutub-Islam/replyzen-pubilc',
-    featured: true,
-    kind: 'personal',
-    accentPreview: 'replyzen',
   },
   {
     slug: 'cpaas',

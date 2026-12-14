@@ -2,6 +2,7 @@
 import { EXPERIENCE } from '@data/experience';
 import SectionHeading from '@components/ui/SectionHeading.astro';
 import Arrow from '@components/ui/Arrow.astro';
+import MagneticButton from '@components/ui/MagneticButton.astro';
 ---
 
 <section id="experience" class="section wrap xp-sec">
@@ -25,6 +26,17 @@ import Arrow from '@components/ui/Arrow.astro';
           <div class="xp__body">
             <h3 class="xp__role">{job.role}</h3>
             <p class="xp__company">{job.company}</p>
+            {job.url && (
+              <div class="xp__site-link">
+                <MagneticButton
+                  href={job.url}
+                  label="View SOCIALLIVO"
+                  arrow="up-right"
+                  external
+                  cursorView
+                />
+              </div>
+            )}
             <p class="xp__summary">{job.summary}</p>
 
             <ul class="xp__points">
